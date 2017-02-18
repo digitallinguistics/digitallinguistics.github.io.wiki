@@ -1,6 +1,6 @@
 # Maintenance Priorities
 * [X] blog.digitallinguistics.io
-* [ ] styles
+* [X] styles
 * [ ] digitallinguistics.io
 * [ ] developer.digitallinguistics.io
 * [ ] spec
