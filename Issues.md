@@ -1,7 +1,7 @@
 # Issues
 
 **Type Labels**
-* *bug* <span style="background-color: #fc2929;">#fc2929</span> - for bugs
+* *bug* <span>#fc2929</span> - for bugs
 * *docs* (#5319e7) - tasks or questions having to do with documentation
 * *duplicate* (#cccccc) - a duplicate question or issue
 * *enhancement* (#84b6eb) - enhancement to or refactoring of the code base, but which doesn't introduce new features
