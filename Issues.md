@@ -17,4 +17,4 @@
 * {milestone} - items that we plan to address in an upcoming milestone
 * *todo* (#d93f0b) - items that we have decided to implement (but may or may not be scheduled yet)
 * *tests* (#0e8a16) - items that have been implemented but need testing
-* *wontfix* (#ffffff) - a feature request that won't be implemented, or a bug that won't be fixed
+* *wontdo* (#ffffff) - a feature request that won't be implemented, or a bug that won't be fixed
