@@ -4,7 +4,7 @@
 * [X] [digitallinguistics.io](https://github.com/digitallinguistics/digitallinguistics.io)
 * [X] developer.digitallinguistics.io
 * [ ] spec
-* [ ] dlx-js
+* [X] dlx-js
 * [ ] dlx-idb
 * [ ] api.digitallinguistics.io
 * [ ] login.digitallinguistics.io
