@@ -2,7 +2,7 @@
 * [X] blog.digitallinguistics.io
 * [X] [styles](https://github.com/digitallinguistics/styles)
 * [X] [digitallinguistics.io](https://github.com/digitallinguistics/digitallinguistics.io)
-* [ ] developer.digitallinguistics.io
+* [X] developer.digitallinguistics.io
 * [ ] spec
 * [ ] dlx-js
 * [ ] dlx-idb
