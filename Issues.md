@@ -10,11 +10,11 @@
 * *meta* (#006b75) - general, high-level questions, comments, or tasks for the project
 * *question* (#cc317c) - a question about anything
 * *security* (#000000) - a bug or other problem that represents a security concern
+* *tests* (#0e8a16) - tasks or issues relating to testing
 
 **Status Labels**
 * *blocked* (#b60205) - waiting on another issue, or a feature to be implemented, etc.
 * *discuss* (#1d76db) - needs discussion with relevant stakeholders to determine next steps
-* *tests* (#0e8a16) - items that have been implemented but need testing
 * *todo* (#b60205) - items that we have decided to implement (but may or may not be scheduled yet)
 * *wishlist* (#d4c5f9) - items that we would like to implement, but haven't scheduled yet
 * *wontdo* (#ffffff) - a feature request that won't be implemented, or a bug that won't be fixed
