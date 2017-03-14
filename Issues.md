@@ -4,7 +4,7 @@
 * *bug* (#d93f0b) - for bugs
 * *docs* (#5319e7) - tasks or questions having to do with documentation
 * *duplicate* (#cccccc) - a duplicate question or issue
-* *enhancement* (#84b6eb) - enhancement to or refactoring of the code base, but which doesn't introduce new features
+* *enhancement* (#c5def5) - enhancement to or refactoring of the code base, but which doesn't introduce new features
 * *feature* (#1d76db) - new feature requests
 * *help* (#fbca04) - a request for help with a task
 * *meta* (#006b75) - general, high-level questions, comments, or tasks for the project
