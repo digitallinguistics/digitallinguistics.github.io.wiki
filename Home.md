@@ -1,18 +1,18 @@
 # Maintenance Priorities
 * [X] blog
+* [X] [spec](https://github.com/digitallinguistics/spec/)
+* [X] [dlx-js](https://github.com/digitallinguistics/dlx-js/)
 * [X] [styles](https://github.com/digitallinguistics/styles/)
 * [X] [website](https://github.com/digitallinguistics/digitallinguistics.io/)
 * [X] [developers](https://github.com/digitallinguistics/digitallinguistics.github.io/)
-* [X] [spec](https://github.com/digitallinguistics/spec/)
-* [X] [dlx-js](https://github.com/digitallinguistics/dlx-js/)
-* [ ] dlx-idb
 * [ ] [api](https://github.com/digitallinguistics/api/)
 * [ ] login
-* [ ] myapps.digitallinguistics.io
+* [ ] app registration
+* [ ] dlx-idb
 * [ ] dlx-api-js
 * [ ] dlx-api-node
 * [ ] dlx-db
 * [ ] app
-* [ ] data.digitallinguistics.io
+* [ ] data explorer
 * [ ] widgets
-* [ ] writer.digitallinguistics.io
+* [ ] writer
