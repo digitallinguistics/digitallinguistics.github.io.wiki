@@ -14,7 +14,7 @@
 
 **Status Labels**
 * *blocked* (#b60205) - waiting on another issue, or a feature to be implemented, etc.
-* *needs review* (#0052cc) - needs discussion or further investigation
+* *needs review* (#1d76db) - needs discussion or further investigation
 * *todo* (#b60205) - items that we have decided to implement (but may or may not be scheduled yet)
 * *wishlist* (#d4c5f9) - items that we would like to implement, but haven't scheduled yet
 * *wontdo* (#ffffff) - a feature request that won't be implemented, or a bug that won't be fixed
