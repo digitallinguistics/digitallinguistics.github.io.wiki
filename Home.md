@@ -4,7 +4,7 @@
 * [X] [website](https://github.com/digitallinguistics/digitallinguistics.io/)
 * [X] [developers](https://github.com/digitallinguistics/digitallinguistics.github.io/)
 * [X] [spec](https://github.com/digitallinguistics/spec/)
-* [ ] [dlx-js](https://github.com/digitallinguistics/dlx-js/)
+* [X] [dlx-js](https://github.com/digitallinguistics/dlx-js/)
 * [ ] dlx-idb
 * [ ] [api](https://github.com/digitallinguistics/api/)
 * [ ] login
