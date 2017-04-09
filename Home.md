@@ -5,7 +5,7 @@
 * [X] [styles](https://github.com/digitallinguistics/styles/)
 * [X] [website](https://github.com/digitallinguistics/website/)
 * [X] [developers](https://github.com/digitallinguistics/digitallinguistics.github.io/)
-* [X] ~~[api](https://github.com/digitallinguistics/api/)~~
+* [X] [api](https://github.com/digitallinguistics/api/)
 * [X] ~~login~~
 * [X] ~~app registration~~
 * [X] ~~dlx-idb~~
