@@ -3,7 +3,7 @@
 * [X] [styles](https://github.com/digitallinguistics/styles/)
 * [X] [website](https://github.com/digitallinguistics/website/)
 * [X] [developers](https://github.com/digitallinguistics/digitallinguistics.github.io/)
-* [ ] [spec](https://github.com/digitallinguistics/spec/)
+* [X] [spec](https://github.com/digitallinguistics/spec/)
 * [ ] [dlx-js](https://github.com/digitallinguistics/dlx-js/)
 * [ ] dlx-idb
 * [ ] [api](https://github.com/digitallinguistics/api/)
