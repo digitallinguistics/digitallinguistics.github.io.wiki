@@ -45,6 +45,8 @@
 - Miccosukee - Jack Martin
 - Koasati - Jack Martin
 - Choctaw - Aaron Broadwell
+- Trique - Aaron Broadwell
+- Timucua - Aaron Broadwell
 - Hiligaynon - UCSB Field Methods Class (Marianne Mithun, Megan Lukaniec, Pat Hall)
 - Shona - UCSB Field Methods Class (Joseph Brooks, Brad McDonnell, Carol Genetti)
 - Chumash (Obispeño) - w/Marianne Mithun
