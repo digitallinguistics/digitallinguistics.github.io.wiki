@@ -6,8 +6,8 @@
 * [X] [spec](https://github.com/digitallinguistics/spec/)
 * [X] [dlx-js](https://github.com/digitallinguistics/dlx-js/)
 * [X] [idb](https://github.com/digitallinguistics/idb)
-* [ ] [api](https://github.com/digitallinguistics/api/)
-* [ ] ~~dlx-api-js~~
+* [X] [api](https://github.com/digitallinguistics/api/)
+* [ ] [api-js](https://github.com/digitallinguistics/api-js/)
 * [ ] ~~dlx-api-node~~
 * [ ] ~~dlx-db~~
 * [ ] [app](https://github.com/digitallinguistics/app/)
