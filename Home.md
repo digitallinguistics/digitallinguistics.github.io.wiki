@@ -7,9 +7,9 @@
 * [X] [dlx-js](https://github.com/digitallinguistics/dlx-js/)
 * [X] [idb](https://github.com/digitallinguistics/idb)
 * [X] [api](https://github.com/digitallinguistics/api/)
-* [ ] [api-js](https://github.com/digitallinguistics/api-js/)
-* [ ] ~~dlx-api-node~~
-* [ ] ~~dlx-db~~
+* [X] [api-js](https://github.com/digitallinguistics/api-js/)
+* [ ] ~~api-node~~
+* [ ] ~~db~~
 * [ ] [app](https://github.com/digitallinguistics/app/)
 * [ ] data explorer
 * [ ] widgets
