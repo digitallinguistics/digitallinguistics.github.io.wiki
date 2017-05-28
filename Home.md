@@ -9,7 +9,7 @@
 * [X] [api](https://github.com/digitallinguistics/api/)
 * [X] [api-js](https://github.com/digitallinguistics/api-js/)
 * [ ] ~~api-node~~
-* [ ] ~~db~~
+* [ ] [db](https://github.com/digitallinguistics/db/)
 * [ ] [app](https://github.com/digitallinguistics/app/)
 * [ ] data explorer
 * [ ] widgets
