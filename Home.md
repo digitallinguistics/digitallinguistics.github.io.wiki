@@ -8,7 +8,7 @@
 * [ ] [idb](https://github.com/digitallinguistics/idb)
 * [X] [api](https://github.com/digitallinguistics/api/)
 * [X] [api-js](https://github.com/digitallinguistics/api-js/)
-* [ ] [db-js](https://github.com/digitallinguistics/db-js/)
+* [X] [db-js](https://github.com/digitallinguistics/db-js/)
 * [ ] [app](https://github.com/digitallinguistics/app/)
 * [ ] data explorer
 * [ ] api-node
