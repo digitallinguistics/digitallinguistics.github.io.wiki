@@ -1,6 +1,7 @@
 # Issues
 
 **Type Labels**
+* *accessibility* (#003f87) - for accessibility issues
 * *bug* (#d93f0b) - for bugs
 * *docs* (#5319e7) - tasks or questions having to do with documentation
 * *duplicate* (#cccccc) - a duplicate question or issue
