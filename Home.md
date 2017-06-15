@@ -1,6 +1,6 @@
 # Maintenance Priorities
 * [X] blog
-* [ ] [styles](https://github.com/digitallinguistics/styles/)
+* [X] [styles](https://github.com/digitallinguistics/styles/)
 * [ ] [website](https://github.com/digitallinguistics/website/)
 * [X] [developers](https://github.com/digitallinguistics/digitallinguistics.github.io/)
 * [X] [spec](https://github.com/digitallinguistics/spec/)
