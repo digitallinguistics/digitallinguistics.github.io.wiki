@@ -10,7 +10,7 @@
 * *help* (#fbca04) - a request for help with a task
 * *meta* (#006b75) - general, high-level questions, comments, or tasks for the project
 * *question* (#cc317c) - a question about anything
-* *security* (#000000) - a bug or other problem that represents a security concern
+* *security* (#000000) - an issue involving security or data privacy concerns
 * *tests* (#0e8a16) - tasks or issues relating to testing
 
 **Status Labels**
