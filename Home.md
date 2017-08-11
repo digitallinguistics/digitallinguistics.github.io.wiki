@@ -7,7 +7,7 @@
 * [X] [dlx-js](https://github.com/digitallinguistics/dlx-js/)
 * [X] [idb](https://github.com/digitallinguistics/idb)
 * [X] [api](https://github.com/digitallinguistics/api/)
-* [ ] [api-js](https://github.com/digitallinguistics/api-js/)
+* [X] [api-js](https://github.com/digitallinguistics/api-js/)
 * [ ] [db-js](https://github.com/digitallinguistics/db-js/)
 * [ ] [tools](https://github.com/digitallinguistics/tools/)
 * [ ] [app](https://github.com/digitallinguistics/app/)
