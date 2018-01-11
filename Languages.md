@@ -10,6 +10,9 @@
 - Chatino (Zenzontepec) - Eric Campbell
 - Abawiri - Brendon Yoder
 - Enggano - Brendon Yoder
+- Classical Nahuatl
+  - A grammar of Classical Nahuatl (Andrews)
+  - Analytical dictionary (Karttunen)
 - Bitur - Phill Rogers
 - Mayan (Kʼicheeʼ) - Phill Rogers
 - Spanish (Nicaraguan) - Jessi Love-Nichols
