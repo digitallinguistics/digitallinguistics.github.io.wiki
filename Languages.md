@@ -58,3 +58,4 @@
 - Old English
 - Corpora from Linguistic Data Consortium
 - [Mokilese](https://scholarspace.manoa.hawaii.edu/handle/10125/43658)
+- [CORAAL](https://oraal.uoregon.edu/coraal)
