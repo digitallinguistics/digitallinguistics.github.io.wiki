@@ -1,4 +1,6 @@
 # Languages to Add
+- English
+  - https://linguistlist.org/issues/29/29-2151.html
 - Chitimacha
 - Kisii
 - Iñupiaq
