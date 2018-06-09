@@ -25,7 +25,6 @@
 - Waorani - Alexia Fawcett
 - ??? - Yi-Yang Cheng
 - Wendat - Megan Lukaniec
-- ??? (Vanuatu) - Caroline Crouch, Kevin Schäfer
 - Abkhaz - Caroline Crouch
 - Koryak - Dibella Caminsky
 - Chini - Joseph Brooks
